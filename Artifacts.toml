@@ -1,0 +1,6 @@
+[oneAPI_Level_Zero_Headers_LTS_2523_40]
+git-tree-sha1 = "f78b0e5e23f18f0927977c907717d8cb921a3ee5"
+
+    [[oneAPI_Level_Zero_Headers_LTS_2523_40.download]]
+    sha256 = "3ef88917f61e6f84fea6dfa996a6ae53499b75f7d90682e3b54f16a8a75f5f6d"
+    url = "https://github.com/JuliaBinaryWrappers/oneAPI_Level_Zero_Headers_LTS_2523_40_jll.jl/releases/download/oneAPI_Level_Zero_Headers_LTS_2523_40-v1.13.0+0/oneAPI_Level_Zero_Headers_LTS_2523_40.v1.13.0.any.tar.gz"
